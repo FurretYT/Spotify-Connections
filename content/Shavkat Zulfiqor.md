@@ -1,0 +1,6 @@
+- [[Surayyo Qosimova]]
+- [[Oisha]]
+- [[Janze]]
+- [[Oydinoy]]
+- [[Baxtiyor G'oziyev]]
+- [[Zafar Qodirov]]

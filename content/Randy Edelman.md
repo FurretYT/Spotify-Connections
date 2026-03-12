@@ -1,0 +1,4 @@
+- [[Andy Williams]]
+- [[Bing Crosby]]
+- [[Judy Garland]]
+- [[José Feliciano]]

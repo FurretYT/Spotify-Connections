@@ -1,0 +1,8 @@
+- [[Kid Cudi]]
+- [[Earl Sweatshirt]]
+- [[Shenseea]]
+- [[Chris Rivers]]
+- [[Nas]]
+- [[Cam'ron]]
+- [[Ghostface Killah]]
+- [[Busta Rhymes]]

@@ -1,0 +1,6 @@
+- [[Hopsin]]
+- [[Emiway Bantai]]
+- [[Tech N9ne]]
+- [[Trippie Redd]]
+- [[Quadeca]]
+- [[Tom MacDonald]]

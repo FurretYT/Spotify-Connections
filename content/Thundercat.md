@@ -1,0 +1,4 @@
+- [[Kendrick Lamar]]
+- [[Bruno Mars]]
+- [[George Clinton]]
+- [[Flying Lotus]]

@@ -1,0 +1,2 @@
+- [[Snoop Dogg]]
+- [[Kendrick Lamar]]

@@ -1,0 +1,2 @@
+- [[2Pac]]
+- [[Kendrick Lamar]]

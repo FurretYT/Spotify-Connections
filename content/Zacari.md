@@ -1,0 +1,3 @@
+- [[Denzel Curry]]
+- [[Kendrick Lamar]]
+- [[Larry June]]

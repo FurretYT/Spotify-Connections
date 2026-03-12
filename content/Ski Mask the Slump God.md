@@ -1,0 +1,2 @@
+- [[XXXTENTACION]]
+- [[Denzel Curry]]

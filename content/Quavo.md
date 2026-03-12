@@ -1,0 +1,8 @@
+- [[Rich the Kid]]
+- [[Takeoff]]
+- [[Major Lazer]]
+- [[A$AP Mob]]
+- [[A$AP Rocky]]
+- [[Playboi Carti]]
+- [[Frank Ocean]]
+- [[Lil Uzi Vert]]

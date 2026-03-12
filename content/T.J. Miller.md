@@ -1,0 +1,7 @@
+- [[Ugly Duckling]]
+- [[Bo Burnham]]
+- [[Doug Benson]]
+- [[Pete Holmes]]
+- [[Miller Davis]]
+- [[Seth Weitberg]]
+- [[Christina Anthony]]

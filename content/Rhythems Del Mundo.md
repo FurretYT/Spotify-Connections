@@ -1,0 +1,3 @@
+- [[Bruno Mars]]
+- [[Red Hot Chilli Peppers]]
+- [[Coldplay]]

@@ -1,0 +1,8 @@
+- [[Jeremih]]
+- [[J. Cole]]
+- [[Future]]
+- [[Kendrick Lamar]]
+- [[SZA]]
+- [[Tee Grizzley]]
+- [[Mozzy]]
+- [[DCMBR]]

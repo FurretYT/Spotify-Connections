@@ -1,0 +1,3 @@
+- [[Kendrick Lamar]]
+- [[Thundercat]]
+- [[Ice Cube]]

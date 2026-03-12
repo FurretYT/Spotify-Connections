@@ -1,0 +1,8 @@
+- [[Tyler, The Creator]]
+- [[A$AP Rocky]]
+- [[Kid Cudi]]
+- [[Lido]]
+- [[Trinidad James]]
+- [[SYRE]]
+- [[Justin Bieber]]
+- [[Joey Bada$$]]

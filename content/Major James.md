@@ -1,0 +1,2 @@
+- [[Jay Rock]]
+- [[Kendrick Lamar]]

@@ -1,0 +1,3 @@
+- [[Rihanna]]
+- [[Kanye West]]
+- [[Kid Cudi]]

@@ -1,0 +1,4 @@
+- [[Tyler, The Creator]]
+- [[JAŸ-Z]]
+- [[N.E.R.D]]
+- [[Kendrick Lamar]]

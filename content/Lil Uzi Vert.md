@@ -1,0 +1,8 @@
+- [[A$AP Mob]]
+- [[A$AP Rocky]]
+- [[Playboi Carti]]
+- [[Quavo]]
+- [[Frank Ocean]]
+- [[Bring Me The Horizon]]
+- [[Glassjaw]]
+- [[Daryl Palumbo]]

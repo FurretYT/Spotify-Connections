@@ -1,0 +1,8 @@
+- [[Larry June]]
+- [[Trey Songz]]
+- [[Jason DeRulo]]
+- [[J. Cole]]
+- [[Diddy]]
+- [[Denzel Curry]]
+- [[Chance the Rapper]]
+- [[A$AP Rocky]]

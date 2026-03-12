@@ -1,0 +1,6 @@
+- [[Rihanna]]
+- [[Jelly Roll]]
+- [[2Pac]]
+- [[JID]]
+- [[The Notorious B.I.G.]]
+- [[Kendrick Lamar]]
